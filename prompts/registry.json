@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "versions": [
+    {
+      "strategy": "B2",
+      "version": "2026-12-13",
+      "status": "frozen_variant",
+      "directory": "prompts/b2/snapshot-2026-12-13",
+      "prompt_sha256": "814d96883020185f3f127ef70991077fe39cc2e3036592d1d009423ec41ad255",
+      "ciphertext_sha256": "0dd1db3447a108466f04ec325d0b64e7a3fec65ac09eac80f61f89266bdb4b81"
+    }
+  ],
+  "current_versions": {
+    "B2": "2026-12-13"
+  },
+  "current_prompt_version": "2026-12-13",
+  "baseline_version": "2026-12-13"
+}
