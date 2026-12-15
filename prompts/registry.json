@@ -8,11 +8,19 @@
       "directory": "prompts/b2/snapshot-2026-12-13",
       "prompt_sha256": "814d96883020185f3f127ef70991077fe39cc2e3036592d1d009423ec41ad255",
       "ciphertext_sha256": "0dd1db3447a108466f04ec325d0b64e7a3fec65ac09eac80f61f89266bdb4b81"
+    },
+    {
+      "strategy": "B2",
+      "version": "4.3.2",
+      "status": "frozen_research",
+      "directory": "prompts/b2/v4.3.2",
+      "prompt_sha256": "a5c4c9cd1955aecd8b8705d22c1193df305ce31058c25398b64b259c6eeabd92",
+      "ciphertext_sha256": "2bfd969b65305672899047feade8c701b761a11e019c9b3f407f78410bca7380"
     }
   ],
   "current_versions": {
-    "B2": "2026-12-13"
+    "B2": "4.3.2"
   },
-  "current_prompt_version": "2026-12-13",
+  "current_prompt_version": "4.3.2",
   "baseline_version": "2026-12-13"
 }

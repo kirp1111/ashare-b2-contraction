@@ -8,9 +8,15 @@ from prompt_vault import ROOT, verify
 class TestPromptVault(unittest.TestCase):
     def test_catalog(self):
         current, blobs = verify()
-        self.assertEqual(len(blobs), 1)
+        self.assertEqual(len(blobs), 2)
         self.assertEqual(len(current), 1)
-        self.assertEqual(current, {("B2", "2026-12-13")})
+        self.assertEqual(current, {("B2", "4.3.2")})
+        self.assertEqual((ROOT / "VERSION").read_text().strip(), "4.3.2")
+        versions = {v["version"]: v["prompt_sha256"] for v, _ in blobs}
+        self.assertEqual(versions, {
+            "2026-12-13": "814d96883020185f3f127ef70991077fe39cc2e3036592d1d009423ec41ad255",
+            "4.3.2": "a5c4c9cd1955aecd8b8705d22c1193df305ce31058c25398b64b259c6eeabd92",
+        })
 
     def test_reject_plaintext(self):
         with tempfile.TemporaryDirectory() as work:
